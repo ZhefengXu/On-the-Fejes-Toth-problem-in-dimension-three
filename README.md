@@ -1,8 +1,4 @@
-# Zhe-Feng Xu
-
-## Preprints
-
-### On the Fejes Tóth problem in dimension three
+On the Fejes Tóth problem in dimension three
 
 Shibing Chen, Yeyao Hu, and Zhe-Feng Xu (2026).
 
